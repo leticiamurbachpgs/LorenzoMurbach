@@ -16,10 +16,37 @@
       max-width: 1000px;
       margin: 0 auto;
     }
+    /* MENU DE NAVEGAÇÃO ENTRE PÁGINAS */
+    .nav-menu {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 25px;
+      background: #ffffff;
+      padding: 12px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+      border: 1px solid #c8e6c9;
+    }
+    .nav-menu a {
+      background: #a3e635;
+      color: #1b4d3e;
+      padding: 8px 16px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      font-size: 13px;
+      transition: background 0.2s;
+    }
+    .nav-menu a:hover, .nav-menu a.active {
+      background: #2e7d32;
+      color: #fff;
+    }
+
     h1 {
       color: #1b4d3e;
       text-align: center;
-      margin-bottom: 25px;
+      margin-bottom: 20px;
       font-size: 26px;
     }
     h2 {
@@ -168,6 +195,13 @@
 <body>
 
   <div class="container">
+    <!-- MENU DE NAVEGAÇÃO -->
+    <div class="nav-menu">
+      <a href="Índice.html">🏠 Página Inicial (Índice)</a>
+      <a href="presentes.html" class="active">🎁 Lista de Presentes</a>
+      <a href="personagens.html">ℹ️ Informações do Aniversário</a>
+    </div>
+
     <h1>Lista de Presentes do Lorenzo 🎁</h1>
 
     <!-- SEÇÃO ROLANTE TOP DESEJOS -->
@@ -322,7 +356,7 @@
         <a href="https://www.mercadolivre.com.br/p/MLB66972685" target="_blank" rel="noopener noreferrer">Comprar</a>
       </div>
       <div class="card">
-        <img src="Kit de Laboratório Químico.PNG" alt="Kit de Laboratório Química">
+        <img src="BRASTOY Kit Científico De Ímãs.PNG" alt="Kit de Laboratório Química">
         <p>Kit de Laboratório Química 100/50 Brinquedos</p>
         <a href="https://br.shp.ee/K3QYyaou" target="_blank" rel="noopener noreferrer">Comprar</a>
       </div>
@@ -332,7 +366,7 @@
         <a href="https://www.mercadolivre.com.br/p/MLB71792608" target="_blank" rel="noopener noreferrer">Comprar</a>
       </div>
       <div class="card">
-        <img src="Camewin Brinquedo Educativo Blocos Científicos.PNG" alt="Brinquedo Educativo Blocos Scientific">
+        <img src="blocos científicos.PNG" alt="Brinquedo Educativo Blocos Scientific">
         <p>Brinquedo Educativo Blocos Scientific Infantil Elétrico Com Motor (108 Peças)</p>
         <a href="https://www.mercadolivre.com.br/p/MLB46479323" target="_blank" rel="noopener noreferrer">Comprar</a>
       </div>
