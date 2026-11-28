@@ -16,10 +16,10 @@
     }
     
     .container {
-      max-width: 900px;
+      max-width: 1000px;
       margin: 0 auto;
       background: #ffffff;
-      padding: 35px;
+      padding: 40px;
       border-radius: 20px;
       box-shadow: 0 10px 30px rgba(0,0,0,0.25);
       border: 4px solid #1b4d3e;
@@ -30,7 +30,7 @@
       display: flex;
       justify-content: center;
       gap: 15px;
-      margin-bottom: 30px;
+      margin-bottom: 35px;
       background: #f1f8e9;
       padding: 12px;
       border-radius: 12px;
@@ -56,8 +56,8 @@
     h1 {
       text-align: center;
       margin-top: 10px;
-      margin-bottom: 30px;
-      font-size: 40px;
+      margin-bottom: 40px;
+      font-size: 42px;
       font-family: 'Arial Black', Impact, sans-serif;
       color: #ffde00;
       letter-spacing: 2px;
@@ -70,45 +70,36 @@
          0px 6px 12px rgba(0,0,0,0.4);
     }
 
-    /* GRADE DE PERSONAGENS */
+    /* GRADE DE IMAGENS GRANDES */
     .grid-personagens {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 20px;
-      margin-top: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
     }
 
-    .card-personagem {
+    .card-imagem {
       background: #f1f8e9;
-      border: 2px solid #a3e635;
-      border-radius: 12px;
+      border: 3px solid #a3e635;
+      border-radius: 15px;
       padding: 20px;
       text-align: center;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      transition: transform 0.2s;
     }
 
-    .card-personagem img {
-      width: 120px;
-      height: 120px;
+    .card-imagem:hover {
+      transform: translateY(-5px);
+    }
+
+    .card-imagem img {
+      width: 100%;
+      max-width: 220px;
+      height: 220px;
       object-fit: contain;
-      margin-bottom: 15px;
-      border-radius: 8px;
-      background: #ffffff;
-      padding: 5px;
-      border: 1px solid #c8e6c9;
-    }
-
-    .card-personagem h3 {
-      color: #276749;
-      margin: 10px 0 5px 0;
-      font-size: 20px;
-    }
-
-    .card-personagem p {
-      font-size: 14px;
-      color: #333;
-      margin: 0;
-      line-height: 1.4;
+      border-radius: 10px;
     }
   </style>
 </head>
@@ -116,7 +107,7 @@
 
   <div class="container">
     
-    <!-- MENU COM BOTÃO DE VOLTAR À PÁGINA INICIAL -->
+    <!-- MENU COM BOTÃO DE VOLTAR -->
     <div class="nav-menu">
       <a href="Index.html">🏠 Página Inicial</a>
       <a href="presentes.html">🎁 Lista de Presentes</a>
@@ -127,46 +118,32 @@
 
     <div class="grid-personagens">
       
-      <div class="card-personagem">
+      <div class="card-imagem">
         <img src="sonic.PNG" alt="Sonic">
-        <h3>Sonic</h3>
-        <p>O ouriço mais rápido do mundo, favorito nas aventuras e HQs!</p>
       </div>
 
-      <div class="card-personagem">
+      <div class="card-imagem">
         <img src="mario.PNG" alt="Super Mario">
-        <h3>Super Mario</h3>
-        <p>O encanador mais famoso dos games e clássico das fases.</p>
       </div>
 
-      <div class="card-personagem">
+      <div class="card-imagem">
         <img src="pokemon.PNG" alt="Pokémon">
-        <h3>Pokémon</h3>
-        <p>Foco especial no Pikachu e no Charmander!</p>
       </div>
 
-      <div class="card-personagem">
-        <img src="kirby.PNG" alt="Kirby">
-        <h3>Kirby</h3>
-        <p>O personagem fofinho e comilão que absorve poderes.</p>
+      <div class="card-imagem">
+        <img src="Kirby.PNG" alt="Kirby">
       </div>
 
-      <div class="card-personagem">
+      <div class="card-imagem">
         <img src="brawlstars.PNG" alt="Brawl Stars">
-        <h3>Brawl Stars</h3>
-        <p>As skins e personagens cheios de ação do jogo mobile.</p>
       </div>
 
-      <div class="card-personagem">
+      <div class="card-imagem">
         <img src="minecraft.PNG" alt="Minecraft">
-        <h3>Minecraft: Story Mode</h3>
-        <p>Aventuras épicas no universo de blocos.</p>
       </div>
 
-      <div class="card-personagem">
+      <div class="card-imagem">
         <img src="ursinho_zangado.PNG" alt="Ursinho Zangado">
-        <h3>Ursinho Zangado</h3>
-        <p>Dos Ursinhos Carinhosos, ele só gosta do que tem a cara zangada e a nuvem na barriga!</p>
       </div>
 
     </div>
