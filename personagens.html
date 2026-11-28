@@ -52,7 +52,7 @@
       color: #fff;
     }
 
-    /* TÍTULO ESTILO MÁRIO */
+    /* TÍTULO PRINCIPAL ESTILO MÁRIO */
     h1 {
       text-align: center;
       margin-top: 10px;
@@ -70,14 +70,14 @@
          0px 6px 12px rgba(0,0,0,0.4);
     }
 
-    /* GRADE DE IMAGENS GRANDES */
+    /* GRADE DE PERSONAGENS */
     .grid-personagens {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 25px;
     }
 
-    .card-imagem {
+    .card-personagem {
       background: #f1f8e9;
       border: 3px solid #a3e635;
       border-radius: 15px;
@@ -85,21 +85,32 @@
       text-align: center;
       box-shadow: 0 6px 15px rgba(0,0,0,0.08);
       display: flex;
-      justify-content: center;
+      flex-direction: column;
       align-items: center;
       transition: transform 0.2s;
     }
 
-    .card-imagem:hover {
+    .card-personagem:hover {
       transform: translateY(-5px);
     }
 
-    .card-imagem img {
+    /* TÍTULO INDIVIDUAL DE CADA CATEGORIA/PERSONAGEM */
+    .card-personagem h3 {
+      color: #276749;
+      margin: 0 0 15px 0;
+      font-size: 20px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .card-personagem img {
       width: 100%;
-      max-width: 220px;
-      height: 220px;
+      max-width: 200px;
+      height: 200px;
       object-fit: contain;
       border-radius: 10px;
+      background: #ffffff;
+      padding: 10px;
+      border: 1px solid #c8e6c9;
     }
   </style>
 </head>
@@ -114,35 +125,43 @@
       <a href="personagens.html" class="active">ℹ️ Personagens Favoritos</a>
     </div>
 
+    <!-- TÍTULO PRINCIPAL -->
     <h1>Personagens do Lorenzo</h1>
 
     <div class="grid-personagens">
       
-      <div class="card-imagem">
+      <div class="card-personagem">
+        <h3>Universo do Sonic</h3>
         <img src="sonic.PNG" alt="Sonic">
       </div>
 
-      <div class="card-imagem">
+      <div class="card-personagem">
+        <h3>Super Mario</h3>
         <img src="mario.PNG" alt="Super Mario">
       </div>
 
-      <div class="card-imagem">
+      <div class="card-personagem">
+        <h3>Mundo dos Pokémon</h3>
         <img src="pokemon.PNG" alt="Pokémon">
       </div>
 
-      <div class="card-imagem">
-        <img src="Kirby.PNG" alt="Kirby">
+      <div class="card-personagem">
+        <h3>Kirby</h3>
+        <img src="kirby.PNG" alt="Kirby">
       </div>
 
-      <div class="card-imagem">
+      <div class="card-personagem">
+        <h3>Brawl Stars</h3>
         <img src="brawlstars.PNG" alt="Brawl Stars">
       </div>
 
-      <div class="card-imagem">
+      <div class="card-personagem">
+        <h3>Minecraft: Story Mode</h3>
         <img src="minecraft.PNG" alt="Minecraft">
       </div>
 
-      <div class="card-imagem">
+      <div class="card-personagem">
+        <h3>Ursinho Zangado</h3>
         <img src="ursinho_zangado.PNG" alt="Ursinho Zangado">
       </div>
 
