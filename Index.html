@@ -7,9 +7,9 @@
   <style>
     body {
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      /* Imagem de fundo ajustada para o formato .jfif */
+      /* Ajustado para exibir a imagem inteira na tela sem cortes */
       background-image: url('fundo_aniversario.jfif');
-      background-size: cover;
+      background-size: 100% 100%;
       background-position: center;
       background-repeat: no-repeat;
       background-attachment: fixed;
@@ -21,7 +21,7 @@
     .container {
       max-width: 800px;
       margin: 0 auto;
-      /* Caixa com fundo translúcido para o texto sobressair e ficar fácil de ler */
+      /* Caixa translúcida para destacar o texto sobre o fundo */
       background: rgba(255, 255, 255, 0.92);
       padding: 30px;
       border-radius: 15px;
@@ -56,11 +56,22 @@
       color: #fff;
     }
 
+    /* ESTILO DE LETRAS TIPO JOGO DO MÁRIO */
     h1 {
-      color: #1b4d3e;
       text-align: center;
-      margin-bottom: 15px;
-      font-size: 28px;
+      margin-bottom: 20px;
+      font-size: 42px;
+      font-family: 'Arial Black', Impact, sans-serif;
+      color: #ffde00; /* Amarelo clássico */
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      /* Efeito de borda e sombra volumosa estilo game */
+      text-shadow: 
+        -3px -3px 0 #002f6c,  
+         3px -3px 0 #002f6c,  
+        -3px  3px 0 #002f6c,  
+         3px  3px 0 #002f6c,
+         0px 5px 10px rgba(0,0,0,0.4);
     }
 
     .info-box {
@@ -94,7 +105,7 @@
       <a href="personagens.html">ℹ️ Personagens Favoritos</a>
     </div>
 
-    <h1>🎉 Niver do Lorenzo 🎉</h1>
+    <h1>Niver do Lorenzo</h1>
 
     <div class="info-box">
       <h3>📅 Detalhes da Festa</h3>
