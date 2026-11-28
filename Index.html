@@ -2,23 +2,112 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <title>Aniversário do Lorenzo - 9 anos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aniversário do Lorenzo</title>
   <style>
-    body { font-family: Arial, sans-serif; background: #f0f8ff; text-align: center; }
-    nav { background: #333; padding: 10px; }
-    nav a { color: white; margin: 0 15px; text-decoration: none; }
-    h1 { color: #2c3e50; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      /* Imagem de fundo ajustada para o formato .jfif */
+      background-image: url('fundo_aniversario.jfif');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      margin: 0;
+      padding: 20px;
+      color: #2e3d32;
+    }
+    
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      /* Caixa com fundo translúcido para o texto sobressair e ficar fácil de ler */
+      background: rgba(255, 255, 255, 0.92);
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+      border: 2px solid #a3e635;
+    }
+
+    /* MENU DE NAVEGAÇÃO */
+    .nav-menu {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 25px;
+      background: #ffffff;
+      padding: 12px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+      border: 1px solid #c8e6c9;
+    }
+    .nav-menu a {
+      background: #a3e635;
+      color: #1b4d3e;
+      padding: 8px 16px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      font-size: 13px;
+      transition: background 0.2s;
+    }
+    .nav-menu a:hover, .nav-menu a.active {
+      background: #2e7d32;
+      color: #fff;
+    }
+
+    h1 {
+      color: #1b4d3e;
+      text-align: center;
+      margin-bottom: 15px;
+      font-size: 28px;
+    }
+
+    .info-box {
+      background: #f1f8e9;
+      padding: 20px;
+      border-radius: 10px;
+      margin-top: 20px;
+      border-left: 5px solid #2e7d32;
+    }
+
+    .info-box h3 {
+      color: #276749;
+      margin-top: 0;
+      font-size: 20px;
+    }
+
+    .info-box p {
+      font-size: 16px;
+      line-height: 1.6;
+      margin: 8px 0;
+    }
   </style>
 </head>
 <body>
-  <h1>Aniversário de 9 anos do Lorenzo Murbach</h1>
-  <p>Data: 20 ou 21 de novembro</p>
-  <p>Local: Player Food – Noite de jogos</p>
-  <p>Prepare-se para uma noite cheia de diversão e jogos!</p>
 
-  <nav>
-    <a href="presentes.html">Lista de Presentes</a>
-    <a href="personagens.html">Personagens Favoritos</a>
-  </nav>
+  <div class="container">
+    <!-- MENU DE NAVEGAÇÃO -->
+    <div class="nav-menu">
+      <a href="Index.html" class="active">🏠 Informações do Aniversário</a>
+      <a href="presentes.html">🎁 Lista de Presentes</a>
+      <a href="personagens.html">ℹ️ Personagens Favoritos</a>
+    </div>
+
+    <h1>🎉 Niver do Lorenzo 🎉</h1>
+
+    <div class="info-box">
+      <h3>📅 Detalhes da Festa</h3>
+      <p><strong>Data:</strong> 12 de Dezembro de 2026</p>
+      <p><strong>Local:</strong> Player Food</p>
+      <p><strong>Endereço:</strong> R. Lápis Lazuli, 6 - Nossa Sra. das Graças, Manaus - AM</p>
+    </div>
+
+    <div class="info-box">
+      <h3>🎮 Sobre o Evento</h3>
+      <p>Venha celebrar o aniversário do Lorenzo connosco! Teremos uma tarde cheia de diversão, jogos eletrônicos, tabuleiros e muita alegria com os personagens favoritos dele.</p>
+    </div>
+  </div>
+
 </body>
 </html>
